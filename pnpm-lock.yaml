@@ -152,7 +152,7 @@ importers:
         version: 7.3.0(eslint@10.17.0)
       eslint-plugin-security:
         specifier: ^4.0.0
-        version: 4.0.1
+        version: 4.2.1
       eslint-plugin-unicorn:
         specifier: ^76.0.0
         version: 76.0.0(eslint@10.17.0)
@@ -3546,8 +3546,8 @@ packages:
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
 
-  eslint-plugin-security@4.0.1:
-    resolution: {integrity: sha512-/lZCkOxPOWaf1jXAqgICrS8St3BMBccIPvhOSUYuV6VCr1o5nFVG998FnTLt6w2Nxb8Uo0nM8fzmnhp+GY/aEg==}
+  eslint-plugin-security@4.2.1:
+    resolution: {integrity: sha512-iF95SSqdSUVTvB7srNXoNeTQIqwfALTn9nmoqJyixSIKqEydlW01Cqb7xNveqE4Zd6YWBoQICQ4FH9NkR1byDg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   eslint-plugin-unicorn@76.0.0:
@@ -9473,7 +9473,7 @@ snapshots:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.17.0)
       eslint: 10.17.0
 
-  eslint-plugin-security@4.0.1:
+  eslint-plugin-security@4.2.1:
     dependencies:
       safe-regex: 2.1.1
 
